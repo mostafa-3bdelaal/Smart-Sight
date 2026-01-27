@@ -17,8 +17,7 @@ Real-time object detection and distance estimation using YOLOv8 and OpenCV. High
 - opencv-python
 - playsound (Linux/Mac)
 
-## Installation
-```bash
-git clone https://github.com/yourusername/Assistive-Vision.git
-cd Assistive-Vision
-pip install -r requirements.txt
+
+https://github.com/user-attachments/assets/a486294b-f4c4-4cea-aafc-d971fe92dbde
+
+
